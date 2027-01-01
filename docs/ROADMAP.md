@@ -8,8 +8,8 @@
 
 Este documento es el **plan vivo de remediación y evolución** de jota-voice. Cada tarea referencia una issue de GitHub; las casillas se tachan al cerrar la issue. Se actualiza en el mismo PR que cierra la issue, o en un PR dedicado.
 
-**Estado de las issues:** https://github.com/Jota-project/jota-voice/issues?q=is:open+label:audit:2026-07-14
-**Repo hermano:** [jota-gateway/docs/ROADMAP.md](https://github.com/Jota-project/jota-gateway/blob/main/docs/ROADMAP.md) — mismo formato, auditoría análoga del BFF.
+**Estado de las issues:** https://github.com/fogarhome/jota-voice/issues?q=is:open+label:audit:2026-07-14
+**Repo hermano:** [jota-gateway/docs/ROADMAP.md](https://github.com/fogarhome/fogar-gateway/blob/main/docs/ROADMAP.md) — mismo formato, auditoría análoga del BFF.
 
 ---
 
@@ -301,5 +301,5 @@ Este documento se actualiza en el mismo PR que cierra la issue, o en un PR dedic
 - [README.md](../README.md) — documentación de instalación y uso
 - [config.example.yaml](../config.example.yaml) — plantilla de configuración
 - [install/](../install/) — instaladores por plataforma (macOS, Termux)
-- Issues de la auditoría: https://github.com/Jota-project/jota-voice/issues?q=label:audit:2026-07-14
-- [jota-gateway/docs/ROADMAP.md](https://github.com/Jota-project/jota-gateway/blob/main/docs/ROADMAP.md) — roadmap del repo hermano (mismo formato)
+- Issues de la auditoría: https://github.com/fogarhome/jota-voice/issues?q=label:audit:2026-07-14
+- [jota-gateway/docs/ROADMAP.md](https://github.com/fogarhome/fogar-gateway/blob/main/docs/ROADMAP.md) — roadmap del repo hermano (mismo formato)

@@ -107,4 +107,4 @@ de Wyoming OWW**.
 **Workaround**: cambiar `gateway.url` en `devices/<id>/config.yaml` a la
 IP local del gateway mientras se diagnostica el DNS.
 
-**Issue**: [jota-voice#5](https://github.com/Jota-project/jota-voice/issues/5).
+**Issue**: [jota-voice#5](https://github.com/fogarhome/jota-voice/issues/5).

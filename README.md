@@ -1,17 +1,17 @@
 # jota-voice
 
-Cliente de voz del ecosistema [Jota](https://github.com/Jota-project), un asistente de voz distribuido y modular.
+Cliente de voz del ecosistema [Jota](https://github.com/fogarhome), un asistente de voz distribuido y modular.
 
-Escucha la wake word en local (Wyoming OpenWakeWord), graba hasta que detecta silencio y hace streaming del audio a [`jota-gateway`](https://github.com/Jota-project/jota-gateway) por una sesión WebSocket persistente. Reproduce la respuesta TTS a medida que llega. Corre en macOS (con icono en la barra de menús) y en Android/Termux (junto al kiosk [`jota-display`](https://github.com/SitoSt/jota-display)). En Linux el cliente funciona, pero aún no tiene instalador (#54).
+Escucha la wake word en local (Wyoming OpenWakeWord), graba hasta que detecta silencio y hace streaming del audio a [`jota-gateway`](https://github.com/fogarhome/fogar-gateway) por una sesión WebSocket persistente. Reproduce la respuesta TTS a medida que llega. Corre en macOS (con icono en la barra de menús) y en Android/Termux (junto al kiosk [`jota-display`](https://github.com/SitoSt/jota-display)). En Linux el cliente funciona, pero aún no tiene instalador (#54).
 
-Ver la [arquitectura completa del ecosistema](https://github.com/Jota-project/.github/blob/main/ARCHITECTURE.md).
+Ver la [arquitectura completa del ecosistema](https://github.com/fogarhome/.github/blob/main/ARCHITECTURE.md).
 
 ## Instalación
 
 Un solo punto de entrada, que detecta la plataforma y lanza el instalador que toca:
 
 ```bash
-git clone https://github.com/Jota-project/jota-voice.git && cd jota-voice
+git clone https://github.com/fogarhome/jota-voice.git && cd jota-voice
 sh install.sh            # sh install.sh --detect solo dice qué plataforma ve
 ```
 
@@ -58,7 +58,7 @@ Desplegar cambios del repo al Mac: `REPO_LOCAL=<copia de despliegue> bash deploy
 En el teléfono, la primera vez:
 
 ```bash
-pkg install git && git clone https://github.com/Jota-project/jota-voice.git ~/jota-voice && cd ~/jota-voice
+pkg install git && git clone https://github.com/fogarhome/jota-voice.git ~/jota-voice && cd ~/jota-voice
 mkdir -p devices/<id> && cp config.example.yaml devices/<id>/config.yaml && nano devices/<id>/config.yaml
 sh install.sh
 ```
