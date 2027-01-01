@@ -120,4 +120,4 @@ Cada issue sigue el mismo workflow de Fase 1 (worktree aislado + TDD + code revi
 
 - `docs/ROADMAP.md` › Fase 2, Decisiones tomadas, Risk register, Acceptance gates
 - `docs/superpowers/specs/2026-07-18-fase-a-audio-kit-design.md` — refactor de audio (colisión §4)
-- Issues `#21`–`#29`: https://github.com/Jota-project/jota-voice/issues?q=label:audit:2026-07-14
+- Issues `#21`–`#29`: https://github.com/fogarhome/jota-voice/issues?q=label:audit:2026-07-14

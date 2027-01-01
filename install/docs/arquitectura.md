@@ -1,6 +1,6 @@
 # jota-voice — Arquitectura del sistema
 
-> ⚠️ **Documento legado.** Describe la arquitectura antigua (jota-orchestrator, jota-inference, jota_db, wyoming-satellite), ya sustituida. La arquitectura actual de Jota (cliente → jota-gateway → STT → OpenClaw → TTS) está en https://github.com/jota-project/.github/blob/main/ARCHITECTURE.md.
+> ⚠️ **Documento legado.** Describe la arquitectura antigua (jota-orchestrator, jota-inference, jota_db, wyoming-satellite), ya sustituida. La arquitectura actual de Jota (cliente → jota-gateway → STT → OpenClaw → TTS) está en https://github.com/fogarhome/.github/blob/main/ARCHITECTURE.md.
 
 ## Objetivo
 
